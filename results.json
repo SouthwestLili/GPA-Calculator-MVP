@@ -1,0 +1,281 @@
+{
+  "success": true,
+  "pdf_path": "samples/sample_transcript.pdf",
+  "processing_time_seconds": 0.14232707023620605,
+  "requires_manual_review": false,
+  "review_reasons": [],
+  "errors": [],
+  "warnings": [],
+  "extraction": {
+    "text": "OFFICIAL ACADEMIC TRANSCRIPT\nStudent: Jane Smith\nStudent ID: 123456789\nProgram: Bachelor of Computer Science\nFall 2023\nCourse Title Credits Grade\nCOMP 1001 Introduction to Computer Science 3.0 A\nMATH 1002 Calculus I 3.0 A-\nENGL 1003 Academic Writing 3.0 B+\nPSYC 1004 Introduction to Psychology 3.0 B\nWinter 2024\nCourse Title Credits Grade\nCOMP 2001 Data Structures 3.0 A+\nMATH 2002 Linear Algebra 3.0 B+\nPHYS 1001 Mechanics 3.0 78\nHIST 1001 World History 3.0 CR\nSummer 2024\nCourse Title Credits Grade\nCOMP 3001 Algorithms 3.0 92\nCOMP 3002 Operating Systems 3.0 A-\nSTAT 2001 Statistics 3.0 B\nAcademic Summary\nTotal Credits Attempted: 33.0\nTotal Credits Earned: 33.0",
+    "page_count": 1,
+    "confidence": "high",
+    "warnings": [],
+    "has_tables": true
+  },
+  "parsing": {
+    "courses": [
+      {
+        "course_code": "COMP 1001",
+        "title": "Introduction To Computer Science",
+        "credits": 3.0,
+        "grade": "A",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "COMP 1001 Introduction to Computer Science 3.0 A"
+      },
+      {
+        "course_code": "MATH 1002",
+        "title": "Calculus I",
+        "credits": 3.0,
+        "grade": "A-",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "MATH 1002 Calculus I 3.0 A-"
+      },
+      {
+        "course_code": "ENGL 1003",
+        "title": "Academic Writing",
+        "credits": 3.0,
+        "grade": "B+",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "ENGL 1003 Academic Writing 3.0 B+"
+      },
+      {
+        "course_code": "PSYC 1004",
+        "title": "Introduction To Psychology",
+        "credits": 3.0,
+        "grade": "B",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "PSYC 1004 Introduction to Psychology 3.0 B"
+      },
+      {
+        "course_code": "COMP 2001",
+        "title": "Data Structures",
+        "credits": 3.0,
+        "grade": "A+",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "COMP 2001 Data Structures 3.0 A+"
+      },
+      {
+        "course_code": "MATH 2002",
+        "title": "Linear Algebra",
+        "credits": 3.0,
+        "grade": "B+",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "MATH 2002 Linear Algebra 3.0 B+"
+      },
+      {
+        "course_code": "PHYS 1001",
+        "title": "Mechanics",
+        "credits": 3.0,
+        "grade": "78",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "PHYS 1001 Mechanics 3.0 78"
+      },
+      {
+        "course_code": "HIST 1001",
+        "title": "World History",
+        "credits": 3.0,
+        "grade": "C",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "HIST 1001 World History 3.0 CR"
+      },
+      {
+        "course_code": "COMP 3001",
+        "title": "Algorithms",
+        "credits": 3.0,
+        "grade": "92",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "COMP 3001 Algorithms 3.0 92"
+      },
+      {
+        "course_code": "COMP 3002",
+        "title": "Operating Systems",
+        "credits": 3.0,
+        "grade": "A-",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "COMP 3002 Operating Systems 3.0 A-"
+      },
+      {
+        "course_code": "STAT 2001",
+        "title": "Statistics",
+        "credits": 3.0,
+        "grade": "B",
+        "confidence": "high",
+        "review_reasons": [],
+        "raw_text": "STAT 2001 Statistics 3.0 B"
+      }
+    ],
+    "unparsed_lines_count": 5,
+    "warnings": [],
+    "detected_format": "standard",
+    "total_courses": 11,
+    "courses_needing_review": 0
+  },
+  "gpa_result": {
+    "gpa": 9.36,
+    "total_credits": 33.0,
+    "total_weighted_points": 309.0,
+    "included_course_count": 11,
+    "excluded_course_count": 0,
+    "review_required_count": 0,
+    "calculation_complete": true,
+    "warnings": [],
+    "included_courses": [
+      {
+        "course_code": "COMP 1001",
+        "title": "Introduction To Computer Science",
+        "credits": 3.0,
+        "original_grade": "A",
+        "carleton_points": 11,
+        "carleton_letter": "A",
+        "weighted_points": 33.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "MATH 1002",
+        "title": "Calculus I",
+        "credits": 3.0,
+        "original_grade": "A-",
+        "carleton_points": 10,
+        "carleton_letter": "A-",
+        "weighted_points": 30.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "ENGL 1003",
+        "title": "Academic Writing",
+        "credits": 3.0,
+        "original_grade": "B+",
+        "carleton_points": 9,
+        "carleton_letter": "B+",
+        "weighted_points": 27.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "PSYC 1004",
+        "title": "Introduction To Psychology",
+        "credits": 3.0,
+        "original_grade": "B",
+        "carleton_points": 8,
+        "carleton_letter": "B",
+        "weighted_points": 24.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "COMP 2001",
+        "title": "Data Structures",
+        "credits": 3.0,
+        "original_grade": "A+",
+        "carleton_points": 12,
+        "carleton_letter": "A+",
+        "weighted_points": 36.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "MATH 2002",
+        "title": "Linear Algebra",
+        "credits": 3.0,
+        "original_grade": "B+",
+        "carleton_points": 9,
+        "carleton_letter": "B+",
+        "weighted_points": 27.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "PHYS 1001",
+        "title": "Mechanics",
+        "credits": 3.0,
+        "original_grade": "78",
+        "carleton_points": 9,
+        "carleton_letter": "B+",
+        "weighted_points": 27.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "HIST 1001",
+        "title": "World History",
+        "credits": 3.0,
+        "original_grade": "C",
+        "carleton_points": 5,
+        "carleton_letter": "C",
+        "weighted_points": 15.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "COMP 3001",
+        "title": "Algorithms",
+        "credits": 3.0,
+        "original_grade": "92",
+        "carleton_points": 12,
+        "carleton_letter": "A+",
+        "weighted_points": 36.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "COMP 3002",
+        "title": "Operating Systems",
+        "credits": 3.0,
+        "original_grade": "A-",
+        "carleton_points": 10,
+        "carleton_letter": "A-",
+        "weighted_points": 30.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      },
+      {
+        "course_code": "STAT 2001",
+        "title": "Statistics",
+        "credits": 3.0,
+        "original_grade": "B",
+        "carleton_points": 8,
+        "carleton_letter": "B",
+        "weighted_points": 24.0,
+        "included_in_gpa": true,
+        "exclusion_reason": null,
+        "review_required": false,
+        "review_reasons": []
+      }
+    ],
+    "excluded_courses": [],
+    "courses_needing_review": []
+  }
+}

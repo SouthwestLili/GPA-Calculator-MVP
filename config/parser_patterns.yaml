@@ -1,0 +1,64 @@
+# Parser Patterns Configuration
+# Regex patterns for extracting course information from transcripts
+# Extensible for different institution formats
+
+# Common course patterns
+course_patterns:
+  # Pattern 1: CODE TITLE CREDITS GRADE (most common)
+  standard_format:
+    description: "Standard format: COURSE_CODE Course Title Credits Grade"
+    pattern: '(?P<code>[A-Z]{2,4}\s*\d{3,4}[A-Z]?)\s+(?P<title>[\w\s\-\&\:]+?)\s+(?P<credits>\d+\.?\d*)\s+(?P<grade>[A-Z][+-]?|\d{1,3}%?)'
+    priority: 1
+
+  # Pattern 2: Tabular format with clear separators
+  tabular_format:
+    description: "Tabular format with clear columns"
+    pattern: '(?P<code>[A-Z]{2,4}\s*\d{3,4}[A-Z]?)\s{2,}(?P<title>[\w\s\-\&\:]+?)\s{2,}(?P<credits>\d+\.?\d*)\s{2,}(?P<grade>[A-Z][+-]?|\d{1,3}%?)'
+    priority: 2
+
+  # Pattern 3: With course number separated
+  separated_code:
+    description: "Course dept and number separated"
+    pattern: '(?P<dept>[A-Z]{2,4})\s+(?P<number>\d{3,4}[A-Z]?)\s+(?P<title>[\w\s\-\&\:]+?)\s+(?P<credits>\d+\.?\d*)\s+(?P<grade>[A-Z][+-]?|\d{1,3}%?)'
+    priority: 3
+
+# Grade patterns
+grade_patterns:
+  letter_grade: '[A-F][+-]?'
+  percentage: '\d{1,3}\.?\d*%?'
+  gpa_point: '\d+\.\d{1,2}'
+
+# Credit patterns
+credit_patterns:
+  standard: '\d+\.?\d*'
+  with_unit: '(\d+\.?\d*)\s*(cr|credits?|units?|hrs?|hours?)?'
+
+# Section markers (to identify different parts of transcript)
+section_markers:
+  course_list_start:
+    - "COURSE HISTORY"
+    - "ACADEMIC RECORD"
+    - "COURSES TAKEN"
+    - "TRANSCRIPT"
+    - "COURSE LISTING"
+  course_list_end:
+    - "TOTAL CREDITS"
+    - "CUMULATIVE GPA"
+    - "ACADEMIC SUMMARY"
+    - "END OF RECORD"
+  term_markers:
+    - 'FALL \d{4}'
+    - 'WINTER \d{4}'
+    - 'SPRING \d{4}'
+    - 'SUMMER \d{4}'
+    - 'SEMESTER \d'
+
+# Lines to ignore
+ignore_patterns:
+  - '^\s*Page \d+'
+  - '^UNOFFICIAL'
+  - '^OFFICIAL'
+  - '^Continued'
+  - '^\s*$'
+  - '^-+$'
+  - '^=+$'
